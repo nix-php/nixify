@@ -52,7 +52,7 @@
         "ghostwriter/result": "^2.0.0",
         "ghostwriter/shell": "^0.1.6",
         "ghostwriter/uuid": "^1.0.4",
-        "nikic/php-parser": "^5.8.0",
+        "nikic/php-parser": "^5.10.0",
         "symfony/process": "^8.1.6"
     },
     "require-dev": {
